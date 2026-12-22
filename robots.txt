@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://modyofficial.github.io/porto/sitemap.xml
+Sitemap: https://modyofficial.github.io/portofolio/sitemap.xml
